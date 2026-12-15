@@ -1,7 +1,4 @@
-﻿
 #region Task1
-using System.Drawing;
-using System.Runtime.ConstrainedExecution;
 
 Student student1 = new Student("Murad", "Esgerov", 22, "SE201");
 Student student2 = new Student("Elizaman", "Bayramov", 20, "SE201");
@@ -20,6 +17,9 @@ int age = int.Parse(Console.ReadLine());
 Console.WriteLine("Enter your group name:");
 string groupName = Console.ReadLine();
 
+Student student4 = new Student(firstName, lastName, age, groupName);
+student4.PrintInfo();
+
 internal class Student
 
 {
@@ -27,7 +27,6 @@ internal class Student
     public string LastName;
     public int Age;
     public string Groupname;
-
 
     public Student(string firstName, string lastName, int age, string groupName)
     {
@@ -40,13 +39,11 @@ internal class Student
     {
         Console.WriteLine($"Name: {Name}, Last Name: {LastName}, Age: {Age}, Group Name: {Groupname}");
     }
-
-
 }
 #endregion
 
 #region Task2
-public class CAR
+public class Car
 {
     public string Brand;
     public string Model;
@@ -54,8 +51,7 @@ public class CAR
     public string Color;
     public int Speed;
 
-
-    public CAR(string brand, string model, string color, int year, int speed)
+    public Car(string brand, string model, string color, int year, int speed)
     {
         Brand = brand;
         Model = model;
